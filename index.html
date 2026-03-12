@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autoservis Nové Hutě | Mníšek pod Brdy</title>
+    <meta name="description" content="Spolehlivý autoservis v Nové Huti u Mníšku pod Brdy. Servis a opravy osobních vozů, rychlé objednání, férový přístup a kvalitně odvedená práce.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i data-lucide="wrench"></i>
+                <span>Autoservis <strong>Nové Hutě</strong></span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#sluzby">Služby</a>
+                <a href="#vyhody">Proč my</a>
+                <a href="#cenik">Ceník</a>
+                <a href="#kontakt">Kontakt</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="tel:+420123456789" class="btn btn-outline btn-sm shadow-sm hidden-mobile">
+                    <i data-lucide="phone"></i> 123 456 789
+                </a>
+                <a href="#kontakt" class="btn btn-primary btn-sm shadow-sm">Objednat servis</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#sluzby">Služby</a>
+            <a href="#vyhody">Proč my</a>
+            <a href="#cenik">Ceník</a>
+            <a href="#kontakt">Kontakt</a>
+            <a href="tel:+420123456789" class="mobile-main-contact"><i data-lucide="phone"></i> +420 123 456 789</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="badge">Nové Hutě – Mníšek pod Brdy</div>
+                <h1>Spolehlivý autoservis ve vašem okolí</h1>
+                <p class="hero-subtitle">Servis a opravy osobních vozů, rychlé objednání, férový přístup a kvalitně odvedená práce s ohledem na vaši bezpečnost.</p>
+                <div class="hero-cta">
+                    <a href="tel:+420123456789" class="btn btn-primary btn-lg shadow-lg">
+                        <i data-lucide="phone-call"></i> Zavolat
+                    </a>
+                    <a href="#kontakt" class="btn btn-secondary btn-lg shadow-sm">
+                        Objednat servis
+                    </a>
+                </div>
+                <div class="hero-features">
+                    <span><i data-lucide="check-circle-2"></i> Férové ceny</span>
+                    <span><i data-lucide="check-circle-2"></i> Rychlé objednání</span>
+                    <span><i data-lucide="check-circle-2"></i> Zkušenosti</span>
+                </div>
+            </div>
+            <div class="hero-image reveal delay-1">
+                <div class="image-wrapper">
+                    <!-- Placeholder auto image from Unsplash -->
+                    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=1000&auto=format&fit=crop" alt="Moderní autoservis">
+                    <div class="floating-card stat-card shadow-lg">
+                        <div class="icon-box"><i data-lucide="star"></i></div>
+                        <div class="stat-info">
+                            <strong>4.9/5</strong>
+                            <span>Skvělé hodnocení</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-blob"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Služby Section -->
+    <section id="sluzby" class="section bg-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge">Naše služby</div>
+                <h2>Co pro vás můžeme udělat</h2>
+                <p>Nabízíme komplexní péči o váš vůz s využitím moderní techniky a letitých zkušeností.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i data-lucide="tool"></i></div>
+                    <h3>Běžný autoservis</h3>
+                    <p>Spolehlivé a rychlé opravy všech typů vozidel. Řešíme mechanické závady, výměny dílů a rutinní kontroly.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card reveal delay-1">
+                    <div class="service-icon"><i data-lucide="droplets"></i></div>
+                    <h3>Výměna oleje a filtrů</h3>
+                    <p>Pravidelná údržba pro dlouhou životnost motoru. Rychlá výměna s využitím prémiových olejů.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card reveal delay-2">
+                    <div class="service-icon"><i data-lucide="circle-dashed"></i></div>
+                    <h3>Brzdy a podvozek</h3>
+                    <p>Vaše bezpečnost je u nás na prvním místě. Kompletní diagnostika, oprava brzd a testy tlumičů.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i data-lucide="monitor-stop"></i></div>
+                    <h3>Diagnostika vozidel</h3>
+                    <p>Rychlé a přesné odhalení skrytých elektronických závad i chybových hlášení moderní technikou.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card reveal delay-1">
+                    <div class="service-icon"><i data-lucide="clipboard-check"></i></div>
+                    <h3>Příprava na STK</h3>
+                    <p>Beze stresu vás připravíme. Auto prohlédneme, závady odstraníme a STK případně vyřídíme za vás.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card reveal delay-2">
+                    <div class="service-icon"><i data-lucide="lifebuoy"></i></div>
+                    <h3>Pneuservis</h3>
+                    <p>Přezutí, vyvážení a kontrola pneumatik na počkání. Nabízíme také uskladnění sezónních pneu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proč právě my Section -->
+    <section id="vyhody" class="section">
+        <div class="container">
+            <div class="features-wrapper">
+                <div class="features-content reveal">
+                    <div class="section-badge">Proč zvolit nás</div>
+                    <h2>Lokální přístup s profesionální kvalitou</h2>
+                    <p>Budujeme dlouhodobé vztahy se zákazníky. U nás se nesetkáte s nesmyslnými přirážkami, ale s osobním přístupem a vysvětlením každé provedené opravy.</p>
+                    
+                    <ul class="features-list">
+                        <li>
+                            <div class="feature-icon"><i data-lucide="banknote"></i></div>
+                            <div>
+                                <h4>Férové ceny bez překvapení</h4>
+                                <p>Cenu opravy vždy konzultujeme předem.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i data-lucide="clock"></i></div>
+                            <div>
+                                <h4>Rychlé termíny</h4>
+                                <p>Snažíme se vycházet vstříc a najít brzký termín.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i data-lucide="award"></i></div>
+                            <div>
+                                <h4>Kvalitní díly a pečlivost</h4>
+                                <p>Pracujeme s osvědčenými dodavateli a nic nešidíme.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <h4>Skvělá dostupnost</h4>
+                                <p>Přímo v Nové Huti, kousek od Mníšku pod Brdy.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="features-image reveal delay-1">
+                    <div class="image-wrapper shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?q=80&w=1000&auto=format&fit=crop" alt="Spokojený mechanik">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ceník Section -->
+    <section id="cenik" class="section bg-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge">Ceny orientačně</div>
+                <h2>Férový a transparentní ceník</h2>
+                <p>Uvedené ceny jsou orientační pro představu. Konkrétní nabídku vám uděláme na míru vašemu vozu.</p>
+            </div>
+            
+            <div class="pricing-card reveal shadow-md">
+                <ul class="pricing-list">
+                    <li>
+                        <span class="service-name">Výměna oleje a filtru <span class="service-desc">(práce)</span></span>
+                        <span class="price">od 500 Kč</span>
+                    </li>
+                    <li>
+                        <span class="service-name">Základní diagnostika vozu</span>
+                        <span class="price">od 600 Kč</span>
+                    </li>
+                    <li>
+                        <span class="service-name">Výměna brzdových destiček <span class="service-desc">(práce/náprava)</span></span>
+                        <span class="price">od 800 Kč</span>
+                    </li>
+                    <li>
+                        <span class="service-name">Příprava na STK a Emise <span class="service-desc">(vč. kontroly)</span></span>
+                        <span class="price">od 1 500 Kč</span>
+                    </li>
+                    <li>
+                        <span class="service-name">Kompletní pneuservis <span class="service-desc">(přezutí, vyvážení 4 kol)</span></span>
+                        <span class="price">od 800 Kč</span>
+                    </li>
+                    <li>
+                        <span class="service-name">Hodinová sazba <span class="service-desc">(mechanické práce)</span></span>
+                        <span class="price">od 700 Kč</span>
+                    </li>
+                </ul>
+                <div class="pricing-footer">
+                    <div class="info-alert">
+                        <i data-lucide="info"></i>
+                        <span>Přesná cena vždy závisí na typu vozidla, složitosti opravy a ceně náhradních dílů. Finální rozpočet schvalujete vy.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt & Mapa Section -->
+    <section id="kontakt" class="section contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info reveal">
+                    <div class="section-badge">Jsme tu pro vás</div>
+                    <h2>Kontaktujte nás</h2>
+                    <p class="contact-sub">Zavolejte nám pro rychlé objednání nebo pokud máte problém na cestě.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="icon"><i data-lucide="phone"></i></div>
+                            <div>
+                                <span>Zavolejte nám</span>
+                                <strong><a href="tel:+420123456789">+420 123 456 789</a></strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon"><i data-lucide="mail"></i></div>
+                            <div>
+                                <span>Napište nám</span>
+                                <strong><a href="mailto:info@autoservis-novehute.cz">info@autoservis-novehute.cz</a></strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <span>Kde nás najdete</span>
+                                <strong>Nové Hutě, 252 10 Mníšek pod Brdy</strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon"><i data-lucide="clock"></i></div>
+                            <div>
+                                <span>Otevírací doba</span>
+                                <strong>Po - Pá: 8:00 - 17:00</strong>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="tel:+420123456789" class="btn btn-primary btn-lg shadow-lg w-full justify-center mt-6">
+                        <i data-lucide="phone-call"></i> Zavolat a domluvit termín
+                    </a>
+                </div>
+                
+                <div class="contact-map reveal delay-1 shadow-lg">
+                    <!-- Google Maps Iframe (Mníšek pod Brdy/Nové Hutě placeholder) -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10291.68837335965!2d14.251458!3d49.8510864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b134d10f8edeb%3A0x400af0f6615bfe0!2sNové%20Hutě%2C%20252%2010%20Mníšek%20pod%20Brdy!5e0!3m2!1scs!2scz!4v1700000000000!5m2!1scs!2scz" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <i data-lucide="wrench"></i>
+                    <span>Autoservis <strong>Nové Hutě</strong></span>
+                </a>
+                <p>Spolehlivý partner pro váš vůz. Moderní přístup, poctivé řemeslo.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Rychlé odkazy</h4>
+                <ul>
+                    <li><a href="#sluzby">Naše služby</a></li>
+                    <li><a href="#vyhody">Výhody servisu</a></li>
+                    <li><a href="#cenik">Ceník prací</a></li>
+                    <li><a href="#kontakt">Kontakt a mapa</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                &copy; <span id="year"></span> Autoservis Nové Hutě – Mníšek pod Brdy. Všechna práva vyhrazena.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
